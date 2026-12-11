@@ -1,4 +1,4 @@
-# Hola, soy Patricio Anrrique 👋
+# Hola, soy Patricio!
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/patricioanrrique)
 [![Instagram](https://img.shields.io/badge/IG-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/patousen)
