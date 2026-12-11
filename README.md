@@ -4,7 +4,7 @@
 [![Instagram](https://img.shields.io/badge/IG-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/tu_usuario)
 [![VitroPunto](https://img.shields.io/badge/VITROPUNTO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patousen/VitroPunto-FundacionPescar)
 
-Estudiante de tercer año de la **Licenciatura en Sistemas** (UNLa) y desarrollador **Full Stack / Backend** en formación (Fundación Pescar). Me interesa construir software con reglas de negocio claras, buen modelado de datos y código que se entienda sin dar vueltas.
+Estudiante de tercer año de la **Licenciatura en Sistemas** (UNLa) y desarrollador **Full Stack / Backend** en formación (Fundación Pescar). Me interesa construir software con reglas de negocio claras, buen modelado de datos y código limpio.
 
 ---
 
