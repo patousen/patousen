@@ -1,6 +1,6 @@
 # Hola, soy Patricio Anrrique 👋
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/patricio-anrrique)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/patricioanrrique)
 [![Instagram](https://img.shields.io/badge/IG-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/patousen)
 [![VitroPunto](https://img.shields.io/badge/VITROPUNTO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patousen/VitroPunto-FundacionPescar)
 
