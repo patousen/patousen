@@ -3,6 +3,7 @@
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/patricioanrrique)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/patousen)
 [![VitroPunto](https://img.shields.io/badge/VITROPUNTO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patousen/VitroPunto-FundacionPescar)
+[![Escala Argentina](https://img.shields.io/badge/ESCALA%20ARGENTINA-3ECF8E?style=for-the-badge&logo=githubpages&logoColor=white)](https://patousen.github.io/dinamica-fundacion-pescar/)
 
 Estudiante de tercer año de la Licenciatura en Sistemas (UNLa) y trainee Full Stack en Fundación Pescar. Backend con Java/Spring Boot, desarrollo web y bases de datos.
 
@@ -28,8 +29,8 @@ Estudiante de tercer año de la Licenciatura en Sistemas (UNLa) y trainee Full S
 ### 📌 Proyectos
 
 * **[VitroPunto](https://github.com/patousen/VitroPunto-FundacionPescar):** Sistema de gestión y reserva de turnos para vidrierías y cerramientos (relevamientos en obra, colocaciones, control de cupos y facturación).
-* **Epicentro Gourmet:** Plataforma web y API REST en equipo con Java, Spring Boot y MySQL para administrar puestos, pedidos y liquidaciones en festivales gastronómicos.
-* - **[Escala Argentina](https://github.com/patousen/dinamica-fundacion-pescar) ([Demo](https://patousen.github.io/dinamica-fundacion-pescar/)):** Juego web interactivo de estimación visual de escalas reales utilizado en vivo por 33 participantes, con ranking en PostgreSQL/Supabase (RLS + Edge Function) y snapshot estático en GitHub Pages.
+* **[Epicentro Gourmet](https://github.com/sOliveto93/TPGrupalHito2Grupo06):** Plataforma web y API REST en equipo con Java, Spring Boot y MySQL para administrar puestos, pedidos y liquidaciones en festivales gastronómicos.
+* **[Escala Argentina](https://github.com/patousen/dinamica-fundacion-pescar) ([Demo](https://patousen.github.io/dinamica-fundacion-pescar/)):** Juego web interactivo de estimación visual de escalas reales utilizado en vivo por 33 participantes, con ranking en PostgreSQL/Supabase (RLS + Edge Function) y snapshot estático en GitHub Pages.
 
 ---
 
